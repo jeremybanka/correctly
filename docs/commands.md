@@ -21,6 +21,8 @@ Run from the repository root with `pnpm run <command>`. `mise.toml` selects Node
 | `change`            | Author release notes; bodies stay on one line.                                                                                                                              |
 | `release:version`   | Prepare versions and release metadata without publishing.                                                                                                                   |
 
+Run `pnpm run workflows:update` to refresh pinned GitHub Actions and mise versions. Pass `--dry-run` to preview the updates.
+
 CI runs `check`, `test:schemars`, `test`, `test:breakage`, `build`, `build:vsix`, `build:zed`, and `test:distribution`. Source tests and builds run independently. Distribution checks run after building the artifacts they inspect. The release workflow versions and publishes with Changesets. Each new stable Schemars release requires an explicit compatibility review and its own `@correctlyjs/schemars` changeset and release. Before 1.0, features/fixes use patches and breaking changes use minors.
 
 ## Unused code
