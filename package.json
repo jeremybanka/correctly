@@ -12,6 +12,7 @@
 		"check:vp": "vp check --no-fmt",
 		"fmt": "dprint fmt && cargo fmt --manifest-path packages/correctly/src/zed/Cargo.toml",
 		"test": "vp run -r test",
+		"workflows:update": "node scripts/update-workflows.node.ts",
 		"test:watch": "vp run -r --parallel --no-cache test:watch",
 		"change": "changeset",
 		"release:publish": "pnpm build && changeset publish",
