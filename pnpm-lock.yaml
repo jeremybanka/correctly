@@ -243,8 +243,8 @@ importers:
         specifier: 3.0.1
         version: 3.0.1(ajv@8.20.0)
       comline:
-        specifier: 0.9.3
-        version: 0.9.3(arktype@3.0.4)(zod@4.6.7)
+        specifier: 0.9.4
+        version: 0.9.4(arktype@3.0.4)(zod@4.6.7)
       ignore:
         specifier: 7.0.17
         version: 7.0.17
@@ -1896,6 +1896,17 @@ packages:
     resolution: {integrity: sha512-xtcKmn8iWGrkbet9qamn+Se3p9Fef2GSuOFKAq0AAx5tPFtB0kWLW+X1WkIHHDuPSpu5goVoffc5+6YHMvx/kQ==}
     peerDependencies:
       arktype: ^2.1.28
+      zod: ^4.2.0
+    peerDependenciesMeta:
+      arktype:
+        optional: true
+      zod:
+        optional: true
+
+  comline@0.9.4:
+    resolution: {integrity: sha512-ZZQqZ1UxZIsiNCIrZze3BjD94+q4eBmpo0FtooBlCnU1XSnRClY/Kb3aC+UdJaEt72zFusWN1eD9hC3Hnws7Kg==}
+    peerDependencies:
+      arktype: ^2.1.28 || ^3.0.0
       zod: ^4.2.0
     peerDependenciesMeta:
       arktype:
@@ -3892,6 +3903,14 @@ snapshots:
   cockatiel@3.2.1: {}
 
   comline@0.9.3(arktype@3.0.4)(zod@4.6.7):
+    dependencies:
+      '@standard-schema/spec': 1.1.0
+      treetrunks: 0.1.13
+    optionalDependencies:
+      arktype: 3.0.4
+      zod: 4.6.7
+
+  comline@0.9.4(arktype@3.0.4)(zod@4.6.7):
     dependencies:
       '@standard-schema/spec': 1.1.0
       treetrunks: 0.1.13
