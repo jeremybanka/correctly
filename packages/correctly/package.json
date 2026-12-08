@@ -70,7 +70,7 @@
 		"@types/node": "26.6.11",
 		"@types/picomatch": "4.0.3",
 		"@types/vscode": "1.146.0",
-		"breakage": "0.10.2"
+		"breakage": "0.10.3"
 	},
 	"engines": {
 		"node": ">=22.18.0"
