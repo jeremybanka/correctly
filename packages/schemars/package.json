@@ -38,7 +38,7 @@
 	},
 	"devDependencies": {
 		"@breakage/changesets": "0.1.0",
-		"breakage": "0.10.2",
+		"breakage": "0.10.3",
 		"correctly": "workspace:*"
 	},
 	"peerDependencies": {
