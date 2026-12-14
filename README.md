@@ -2,7 +2,7 @@
 
 JSON Schema validation for JSON, JSONC, YAML, and TOML in CI and editors, using one external TypeScript configuration. Correctly composes parser and validator adapters in a CLI, a stdio language server, and bundled VS Code and Zed extensions.
 
-![Tung-Tung Certified: 100% Free-Range Slop](assets/brand/free-range-slop.png)
+![Tung-Tung-Tung Certified: 100% Free-Range Slop](assets/brand/free-range-slop.png)
 
 **AI disclosure:** Correctly’s code was implemented entirely with AI.
 
