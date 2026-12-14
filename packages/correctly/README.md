@@ -2,9 +2,9 @@
 
 Compose JSON, JSONC, YAML, and TOML parsers with validators in one TypeScript configuration for CI and editors.
 
-![100% Certified Free Range Slop](https://raw.githubusercontent.com/jeremybanka/correctly/main/assets/brand/free-range-slop.png)
+![Tung-Tung Certified: 100% Free-Range Slop](https://raw.githubusercontent.com/jeremybanka/correctly/main/assets/brand/free-range-slop.png)
 
-**AI disclosure:** Correctly was built entirely with AI.
+**AI disclosure:** Correctly’s code was implemented entirely with AI.
 
 ```ts
 import { defineConfig, json } from "correctly"
