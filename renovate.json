@@ -30,6 +30,11 @@
 	],
 	"packageRules": [
 		{
+			"description": "Exempt Node runtime releases from the release-age wait",
+			"matchDatasources": ["node-version"],
+			"minimumReleaseAge": null
+		},
+		{
 			"description": "Frozen peer environments change only with reviewed compatibility contracts",
 			"matchFileNames": ["packages/schemars/peer-environments/**"],
 			"enabled": false
