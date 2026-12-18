@@ -74,10 +74,10 @@
       "packages": {}
     },
     "https://www.schemastore.org/tsconfig.json": {
-      "digest": "4323b790e65e979876bd48c7387a5150520e0c4cf1e36c221252a7234c2bd70a",
-      "discoveredAt": "2026-10-13T17:58:44.845Z",
+      "digest": "f856946df4e5363a5f204a562c4af7f65645443396d5093c40d83fa3c6ca7ea4",
+      "discoveredAt": "2026-12-18T21:46:51.931Z",
       "packages": {
-        "typescript": "7.0.2"
+        "typescript": "7.1.2"
       }
     }
   }
