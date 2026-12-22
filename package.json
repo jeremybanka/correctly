@@ -36,7 +36,7 @@
 		"@dprint/oxc": "0.56.0",
 		"@dprint/toml": "0.11.3",
 		"correctly": "workspace:*",
-		"dprint": "0.67.1",
+		"dprint": "0.67.2",
 		"dprint-plugin-yaml": "0.6.0",
 		"knip": "6.57.0",
 		"typescript": "7.1.2",
